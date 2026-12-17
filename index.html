@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0b12">
+  <meta name="description" content="Rishabh Sharma, full-stack developer in Noida. Explore AlgoLens, web applications, and selected engineering work.">
+  <title>Rishabh Sharma — Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell nav-inner">
+      <a class="wordmark" href="#top"><span class="monogram" aria-hidden="true">R<span>.</span></span> Rishabh Sharma</a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" id="top" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <p class="eyebrow"><i></i> Full-stack developer · Noida, India</p>
+        <h1 id="hero-heading">Rishabh<br><span>Sharma.</span></h1>
+        <p class="intro">I build full-stack products, from an interactive algorithm debugger to the APIs and databases behind everyday web apps.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="assets/rishabh-sharma-resume.pdf">View résumé <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/RishabhbhardwajA?tab=repositories">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/rishabh-sharma-312854355/">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="https://leetcode.com/u/Aarabh_180924/">LeetCode <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <canvas id="hero-art"></canvas>
+      </div>
+    </section>
+
+    <section class="work shell" id="projects" aria-labelledby="work-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow"><i></i> Portfolio</p><h2 id="work-heading">Selected work<span>.</span></h2></div>
+        <a class="text-link" href="https://github.com/RishabhbhardwajA?tab=repositories">All repositories <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <article id="algolens" class="featured">
+        <div class="featured-copy">
+          <p class="eyebrow">Featured project / Developer tools</p>
+          <h3>AlgoLens</h3>
+          <p>Step through algorithms line by line, watch variables change, and learn how common bugs affect execution. The platform covers 23 algorithms and includes a Bug Lab and predict-the-next-step challenges.</p>
+          <ul class="tags" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>Node.js</li><li>Docker</li><li>Kubernetes</li></ul>
+          <div class="actions">
+            <a class="button primary" href="https://algo-lens-xi.vercel.app/" aria-label="Open AlgoLens demo">Open demo <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="https://github.com/RishabhbhardwajA/AlgoLens" aria-label="View AlgoLens source code">View code <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="lab">
+          <div class="lab-top"><span class="window-dots" aria-hidden="true"><b></b><b></b><b></b></span><span>AlgoLens · Interactive preview</span></div>
+          <div class="lab-body">
+            <div class="lab-label"><h4>Binary search</h4><span>TARGET = 18</span></div>
+            <ol class="array" aria-label="Sorted search array" id="search-array">
+              <li>2</li><li>5</li><li>8</li><li>12</li><li>18</li><li>23</li><li>29</li>
+            </ol>
+            <p id="search-status" role="status">Search for 18 in the sorted array.</p>
+            <div class="lab-controls" hidden>
+              <button id="reset-search" type="button">Reset</button>
+              <button id="step-search" type="button">Next step <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <div class="project-grid">
+        <article class="project" id="school-erp">
+          <div class="project-art art-school">
+            <img src="assets/images/school-preview.webp" alt="Delhi Excellence Public School homepage with navigation for admissions and school portals" width="900" height="516" loading="lazy" decoding="async">
+          </div>
+          <div class="project-copy">
+            <p class="eyebrow">Education / Operations</p>
+            <h3>School ERP</h3>
+            <p>A school operations platform for Delhi Excellence Public School, with admissions, fees, faculty, transport, and events behind role-based access.</p>
+            <ul class="tags" aria-label="Technologies"><li>Next.js</li><li>MongoDB</li><li>JWT</li></ul>
+            <div class="project-links">
+              <a href="https://school-demo-chi.vercel.app/" aria-label="Open School ERP demo">Open demo <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/RishabhbhardwajA/School" aria-label="View School ERP source code">View code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" id="travelon">
+          <div class="project-art art-travelon">
+            <img src="assets/images/travelon-preview.webp" alt="Travelon property listings with destination filters and nightly prices" width="900" height="516" loading="lazy" decoding="async">
+          </div>
+          <div class="project-copy">
+            <p class="eyebrow">Travel / Marketplace</p>
+            <h3>Travelon</h3>
+            <p>A travel marketplace with account authentication, user-managed listings and reviews, and Cloudinary image uploads.</p>
+            <ul class="tags" aria-label="Technologies"><li>Node.js</li><li>Express</li><li>MongoDB</li><li>EJS</li></ul>
+            <div class="project-links">
+              <a href="https://travel-listing-pyt8.onrender.com/" aria-label="Open Travelon demo">Open demo <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/RishabhbhardwajA/TravelOn" aria-label="View Travelon source code">View code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" id="roamready">
+          <div class="project-art art-roamready">
+            <img src="assets/images/roamready-preview.webp" alt="RoamReady storefront featuring travel gear" width="900" height="516" loading="lazy" decoding="async">
+          </div>
+          <div class="project-copy">
+            <p class="eyebrow">Commerce / Full stack</p>
+            <h3>RoamReady</h3>
+            <p>A travel gear storefront with product discovery, a shopping cart, and order tracking. The repository includes an API reference and automated tests.</p>
+            <ul class="tags" aria-label="Technologies"><li>Next.js</li><li>TypeScript</li><li>Express</li><li>MongoDB</li></ul>
+            <div class="project-links">
+              <a href="https://roam-ready-ten.vercel.app/" aria-label="Open RoamReady demo">Open demo <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/RishabhbhardwajA/RoamReady" aria-label="View RoamReady source code">View code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" id="ai-interview">
+          <div class="project-art art-ai-interview">
+            <img src="assets/images/ai-interview-preview.webp" alt="AI Interview Platform homepage introducing adaptive technical interviews" width="900" height="516" loading="lazy" decoding="async">
+          </div>
+          <div class="project-copy">
+            <p class="eyebrow">Applied AI / Career tools</p>
+            <h3>AI Interview Platform</h3>
+            <p>An adaptive technical interview platform with Groq-powered practice, progress analytics, and separate dashboards for students, mentors, and administrators.</p>
+            <ul class="tags" aria-label="Technologies"><li>Next.js</li><li>Groq</li><li>MongoDB</li><li>JWT</li></ul>
+            <div class="project-links">
+              <a href="https://ai-interview-qx3x.vercel.app/" aria-label="Open AI Interview Platform demo">Open demo <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/RishabhbhardwajA/AI-interview" aria-label="View AI Interview Platform source code">View code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project project-wide" id="biokit">
+          <div class="project-art art-biokit">
+            <img src="assets/images/biokit-preview.webp" alt="Smart Bio-Kit homepage with farming guides and language options" width="900" height="516" loading="lazy" decoding="async">
+          </div>
+          <div class="project-copy">
+            <p class="eyebrow">Sustainable agriculture / Localization</p>
+            <h3>Smart Groundnut Bio-Kit</h3>
+            <p>A multilingual storefront and grower education site for a groundnut farming kit, with instructional videos and an AI assistant.</p>
+            <ul class="tags" aria-label="Technologies"><li>React</li><li>Express</li><li>MongoDB</li><li>Gemini</li></ul>
+            <div class="project-links">
+              <a href="https://sustainable-biio-kit.vercel.app/" aria-label="Open Smart Groundnut Bio-Kit demo">Open demo <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/RishabhbhardwajA/sustainable-biioKit" aria-label="View Smart Groundnut Bio-Kit source code">View code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="shell section experience" id="experience" aria-labelledby="experience-heading">
+      <div class="section-heading"><div><p class="eyebrow"><i></i> Résumé</p><h2 id="experience-heading">Experience<span>.</span></h2></div></div>
+      <div class="timeline">
+        <article><p class="date">Feb – Apr 2026 · Remote</p><div><h3>Full-Stack Developer Intern</h3><p class="company">CodTech IT Solutions</p><p>Built MERN features, optimized REST APIs and MongoDB queries, and implemented authentication, input validation, and centralized error handling.</p><a class="text-link" href="https://drive.google.com/file/d/1MkVLFHowLdo4FxLrTZpjrSuB0x741Yl6/view?usp=sharing">View certificate <span aria-hidden="true">↗</span></a></div></article>
+        <article><p class="date">Jun – Aug 2025 · Remote</p><div><h3>Web Development Intern</h3><p class="company">Juzzt Startup</p><p>Improved React rendering and API requests, integrated checkout payments, and built reusable components.</p></div></article>
+      </div>
+    </section>
+
+    <section class="shell section about" id="about" aria-labelledby="about-heading">
+      <div class="about-main">
+        <figure><img src="assets/images/rishabh-sharma.png" loading="lazy" alt="Rishabh Sharma"></figure>
+        <div class="about-copy">
+          <p class="eyebrow"><i></i> About</p>
+          <h2 id="about-heading">Beyond the code<span>.</span></h2>
+          <p>I’m a computer science student and full-stack developer in Noida. I also represented Kendriya Vidyalaya Sangathan at the National Hockey Championship twice.</p>
+          <div class="about-stat"><strong>280+</strong> <a class="text-link" href="https://leetcode.com/u/Aarabh_180924/">LeetCode problems solved <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </div>
+      <div class="credentials">
+        <div id="education"><h3>Education</h3><p><strong>JSS Academy of Technical Education</strong><br>B.Tech, Computer Science &amp; Engineering · 2024–2028</p><details><summary>Earlier education</summary><ul><li>Saraswati Shishu Vidya Mandir Sr. Sec. School · CBSE Class XII</li><li>Kendriya Vidyalaya Neemuch · CBSE Class X</li></ul></details></div>
+        <div id="skills"><h3>Technical skills</h3><ul class="tags"><li>JavaScript / TypeScript</li><li>Java</li><li>Python</li><li>C</li><li>SQL</li><li>React / Next.js</li><li>Node.js / Express</li><li>MongoDB</li><li>AWS</li><li>Docker</li><li>Kubernetes</li><li>Jenkins</li><li>Terraform</li><li>Ansible</li></ul></div>
+      </div>
+    </section>
+
+    <section class="shell section" id="contact" aria-labelledby="contact-heading">
+      <div class="contact-panel">
+        <p class="eyebrow"><i></i> Open to opportunities</p>
+        <h2 id="contact-heading">Let’s talk<span>.</span></h2>
+        <div class="actions">
+          <a class="button primary" href="mailto:rishabh260720004@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="https://www.linkedin.com/in/rishabh-sharma-312854355/">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="tel:+919131540359">Call me <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <a class="wordmark" href="#top"><span class="monogram" aria-hidden="true">R<span>.</span></span> Rishabh Sharma</a>
+    <div><a href="https://github.com/RishabhbhardwajA?tab=repositories">GitHub ↗</a><a href="https://leetcode.com/u/Aarabh_180924/">LeetCode ↗</a><a href="#top">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>
